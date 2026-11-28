@@ -1,4 +1,5 @@
-def celsius_to_fahrenheit(c):
-    return c * 9 / 5 + 32
-c = float(input("Цельсий: "))
-print("Фаренгейт:", celsius_to_fahrenheit(c))
+def celsius_to_fahrenheit(c):#Задаем функцию для перевода из цельсий в фаренгейты
+    return c * 9 / 5 + 32#Возвращаем с формулой для перевода
+c = float(input("Цельсий: "))#Ввод градусов 
+f = celsius_to_fahrenheit(c)#Задаем переменную в которую впишем наше значение функии
+print("Фаренгейт:", round(f, 2))#Выводим значение с округлением до сотых
